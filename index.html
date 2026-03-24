@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>TaskBoard Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h2>TaskBoard</h2>
+    <nav>
+      <button onclick="setFilter('all')" class="active">🏠 Todas</button>
+      <button onclick="setFilter('Estudo')">📚 Estudo</button>
+      <button onclick="setFilter('Trabalho')">💼 Trabalho</button>
+      <button onclick="setFilter('Pessoal')">🏡 Pessoal</button>
+    </nav>
+  </aside>
+
+  <!-- MAIN -->
+  <main class="main">
+
+    <!-- HEADER -->
+    <header class="topbar">
+      <h1>Minhas Tarefas</h1>
+      <div class="stats">
+        <div><strong id="total">0</strong><span>Total</span></div>
+        <div><strong id="done">0</strong><span>Concluídas</span></div>
+      </div>
+    </header>
+
+    <!-- INPUT MELHORADO -->
+    <section class="input-area">
+      <div class="input-group">
+        <input id="taskInput" placeholder="O que você precisa fazer hoje?" />
+        
+        <select id="category">
+          <option>📚 Estudo</option>
+          <option>💼 Trabalho</option>
+          <option>🏡 Pessoal</option>
+        </select>
+
+        <button id="addBtn">➕ Adicionar</button>
+      </div>
+    </section>
+
+    <!-- BUSCA -->
+    <input id="search" class="search" placeholder="Buscar tarefa..." />
+
+    <!-- TAREFAS -->
+    <section class="tasks-wrapper">
+
+      <div>
+        <h2>🟡 Em andamento</h2>
+        <div id="pendingList" class="tasks"></div>
+      </div>
+
+      <div>
+        <h2>✅ Concluídas</h2>
+        <div id="doneList" class="tasks done-area"></div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
