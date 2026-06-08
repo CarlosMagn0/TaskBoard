@@ -44,11 +44,7 @@ https://github.com/CarlosMagn0/TaskBoard
 
 ## 📸 Preview
 
-Adicione uma captura de tela do projeto para facilitar a visualização:
 
-```md
-![Preview do TaskBoard](./img/taskboard.png)
-```
 
 ---
 
